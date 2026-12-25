@@ -88,6 +88,8 @@ node --test tests/
 
 ## Put it on the iPhone
 
+The app is live at https://m-solkar.github.io/pulse/ (GitHub Pages, repository `m-solkar/pulse`). To publish a change, commit it and run `git push`. The steps below describe how that hosting was set up, in case you ever move it.
+
 The iPhone needs the app served from an HTTPS address. Opening the files from iCloud Drive in the Files app will not work. The simplest free host is GitHub Pages:
 
 1. Create a free account at github.com.
